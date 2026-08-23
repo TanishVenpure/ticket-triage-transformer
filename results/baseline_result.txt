@@ -1,0 +1,63 @@
+======================================================================
+  CATEGORY MODEL
+======================================================================
+  train=11,322  val=2,426  test=2,427
+
+Validation macro-F1: 0.5145
+
+Test macro-F1:    0.5080
+Test weighted-F1: 0.5027
+
+Per-class report:
+
+                                 precision    recall  f1-score   support
+
+           Billing and Payments       0.74      0.81      0.78       237
+               Customer Service       0.41      0.40      0.41       358
+                     IT Support       0.40      0.50      0.44       288
+                  Other/General       0.47      0.64      0.54        86
+                Product Support       0.51      0.39      0.44       456
+          Returns and Exchanges       0.42      0.53      0.47       122
+            Sales and Pre-Sales       0.29      0.55      0.38        76
+Service Outages and Maintenance       0.52      0.69      0.59        99
+              Technical Support       0.59      0.47      0.52       705
+
+                       accuracy                           0.50      2427
+                      macro avg       0.48      0.55      0.51      2427
+                   weighted avg       0.52      0.50      0.50      2427
+
+Saved confusion matrix to results\baseline_confusion_matrix_category.png
+Saved 15 misclassified examples to results\baseline_misclassified_category.csv
+
+======================================================================
+  URGENCY MODEL
+======================================================================
+  train=11,322  val=2,426  test=2,427
+
+Validation macro-F1: 0.6069
+
+Test macro-F1:    0.5856
+Test weighted-F1: 0.5974
+
+Per-class report:
+
+              precision    recall  f1-score   support
+
+        high       0.65      0.63      0.64       943
+         low       0.47      0.58      0.52       501
+      medium       0.63      0.57      0.60       983
+
+    accuracy                           0.60      2427
+   macro avg       0.58      0.59      0.59      2427
+weighted avg       0.60      0.60      0.60      2427
+
+Saved confusion matrix to results\baseline_confusion_matrix_urgency.png
+Saved 15 misclassified examples to results\baseline_misclassified_urgency.csv
+
+Saved summary to results\baseline_summary.json
+
+======================================================================
+  BASELINE SUMMARY (record these — this is your comparison table)
+======================================================================
+category      test macro-F1=0.5080  test weighted-F1=0.5027
+urgency       test macro-F1=0.5856  test weighted-F1=0.5974

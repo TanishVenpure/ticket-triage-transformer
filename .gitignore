@@ -1,0 +1,47 @@
+# Trained model artifacts — too large for GitHub (checkpoints are 250-500MB,
+# GitHub's hard limit is 100MB/file). The working model ships inside the
+# Docker images published to Docker Hub (see README) instead of in Git.
+models/*.pt
+models/*.onnx
+models/*.onnx.data
+models/ticket_classifier_preprocessed.onnx
+models/label_encoders_roberta-base.pkl
+# label_encoders.pkl is tiny (few hundred bytes) and useful for reference — kept.
+
+# Raw dataset — download instructions are in the README instead of committing
+# the CSV; keeps the repo lean and avoids any dataset redistribution concerns.
+data/raw/*.csv
+
+# Superseded experiment artifacts — the numbers these represent are already
+# in the README's comparison tables; keeping only the final model's images
+# and JSON so the repo tells one clean story instead of every intermediate run.
+results/finetuned_confusion_matrix_category_roberta-base.png
+results/finetuned_confusion_matrix_urgency_roberta-base.png
+results/finetuned_summary_lr2e5.json
+results/finetuned_summary_lr3e5.json
+results/finetuned_summary_roberta-base.json
+results/baseline_misclassified_category.csv
+results/baseline_misclassified_urgency.csv
+data/processed/support_label_samples.csv
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+*.egg-info/
+
+# Environments
+.venv/
+venv/
+env/
+.env
+
+# Editor / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Docker
+*.log

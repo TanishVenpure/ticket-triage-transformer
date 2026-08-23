@@ -1,0 +1,31 @@
+# Data and training artifacts — not needed to serve the model
+data/
+src/
+tests/
+notebooks/
+
+# Large training checkpoints and rejected model — explicitly NOT copied
+# into the image (see Dockerfile), but excluded here too so they don't
+# even bloat the build context sent to the Docker daemon.
+models/*.pt
+models/ticket_classifier_quantized.onnx
+models/label_encoders_roberta-base.pkl
+
+# Everything else that doesn't belong in an image
+.git/
+.gitignore
+.pytest_cache/
+__pycache__/
+*.pyc
+.venv/
+venv/
+env/
+.env
+*.md
+pytest.ini
+results/*.png
+results/*.csv
+results/quantization_benchmark.json
+results/quantization_accuracy_check.json
+results/finetuned_summary*.json
+results/baseline_summary.json

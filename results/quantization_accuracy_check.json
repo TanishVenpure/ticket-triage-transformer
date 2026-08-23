@@ -1,0 +1,8 @@
+{
+  "fp32_category_macro_f1": 0.6650153321505105,
+  "int8_category_macro_f1": 0.5710367290194925,
+  "fp32_urgency_macro_f1": 0.724592293057574,
+  "int8_urgency_macro_f1": 0.6215704891913214,
+  "category_prediction_agreement": 0.6938607334157396,
+  "urgency_prediction_agreement": 0.7478368355995055
+}
